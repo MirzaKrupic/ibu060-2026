@@ -6,7 +6,7 @@ Base cases, recursive calls, when (not) to use recursion.
 
 ## Lecture
 
-Code from the lecture is added to a `lecture/` folder here after class.
+Code from the lecture is in the [`lecture/`](lecture/) folder.
 
 ## Lab
 
