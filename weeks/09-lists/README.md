@@ -6,7 +6,7 @@ Creating and changing lists, list methods, 2D lists.
 
 ## Lecture
 
-Code from the lecture is added to a `lecture/` folder here after class.
+Code from the lecture is in the [`lecture/`](lecture/) folder.
 
 ## Lab
 
