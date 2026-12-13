@@ -1,0 +1,7 @@
+first = set(input("Class A: ").split())
+second = set(input("Class B: ").split())
+print("Both:", len(first & second))
+print("Either:", len(first | second))
+print("Only A:", len(first - second))
+print("Only B:", len(second - first))
+print("Exactly one:", len(first ^ second))

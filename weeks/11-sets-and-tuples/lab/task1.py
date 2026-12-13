@@ -1,0 +1,6 @@
+x = int(input("X: "))
+y = int(input("Y: "))
+point = (x, y)
+mirror = (y, x)
+print("Point:", point)
+print("Mirror:", mirror)
