@@ -1,0 +1,8 @@
+10:01 INFO server started
+10:02 ERROR disk full
+10:03 INFO login ana
+10:04 ERROR timeout
+10:05 INFO login bo
+10:06 INFO logout ana
+10:07 ERROR timeout
+10:08 INFO backup done
