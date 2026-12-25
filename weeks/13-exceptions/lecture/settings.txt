@@ -1,0 +1,4 @@
+volume=70
+theme=dark
+font big
+volume=loud

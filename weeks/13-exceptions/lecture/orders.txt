@@ -1,0 +1,5 @@
+Notebook,3,4
+Pen,10,1
+Stapler,two,6
+Ruler,5
+Marker,2,3
